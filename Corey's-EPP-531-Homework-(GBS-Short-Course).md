@@ -1,4 +1,4 @@
-## [[Day 1]] Homework
+## [[Day 2 Homework]]
 * Create new directory for analysis
 * Symbolically link assigned read set
 * Run fastqc
