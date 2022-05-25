@@ -8,4 +8,4 @@
 * Map _Solenopsis_ reads to the _Solenopsis_ genome with bwa
 * Run samtools flagstat on the bam file
 * Paste results from fastqc and flagstat in google doc
-* Write a fot loop that reads files and prints file names
+* Write a for loop that reads files and prints file names
