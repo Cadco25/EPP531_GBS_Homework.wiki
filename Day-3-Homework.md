@@ -32,12 +32,14 @@ Now I can generate stats on the bam file.
 ```
 samtools flagstat SRR6922278_sorted.bam > SRR6922278_sorted.stats
 ```
-**NOTE: My alignment did not work. 
 
 Now I can calculate the percentage of reads that mapped.
 
 ```
 spack load bc%gcc@8.4.1
-echo $(cat SRR6922278_sorted.bam | wc -l) | bc
-# divide this number with the number provided by flagstat, that will be your % mapped reads
+# divide by 4 because this is not a paired end read
+echo $(cat SRR6922278_sorted.bam | wc -l)/4 | bc
+# 1223105
+# divide this number with the number provided by flagstat, that will be your % mapped
+# 1223105/1225376 = 0.998 x 100 = 99.8% 
 ```
