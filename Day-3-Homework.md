@@ -32,6 +32,7 @@ Now I can generate stats on the bam file.
 ```
 samtools flagstat SRR6922278_sorted.bam > SRR6922278_sorted.stats
 ```
+**NOTE: My alignment did not work. 
 
 Now I can calculate the percentage of reads that mapped.
 
